@@ -84,8 +84,9 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Collaborators
 
-* [QGIS.ORG](http://www.qgis.org]
+* [QGIS.ORG](http://www.qgis.org)
 * [qgis.es](http://qgis.es)
+* [Xeoinquetos](https://xeoinquedos.wordpress.com/)
 * [Concello e A Coruña](https://www.coruna.gal)
 * [OSGeo](https://www.osgeo.org)
 * [Universidade da Coruña](https://www.udc.es)
@@ -122,6 +123,24 @@ Workshop and demos [details](https://docs.google.com/spreadsheets/d/1jscFi1Qmcaa
 ## Accommodation
 
 We weren't able to find convenient collective agreement with hotels. Our suggestion is to book using the common web platforms. 
+
+We can recommend these accommodations for their quality / price ratio and if you book through this ['Booking.com' link](https://www.booking.com/s/11_6/7d8c1671), you will receive a refund of €15 after your stay:
+
+* [Pensión Las Rías](https://www.booking.com/hotel/es/pensia3n-las-rias.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=2;nflt=pri%3D1%3Boos%3D1%3Bfc%3D2%3Bhotelfacility%3D107%3B;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&#map_closed). Doble rooms about €30/night approx.
+
+* [Hostal Roma](https://www.booking.com/hotel/es/pensia3n-roma.es.html?aid=318615;label=New_English_EN_ALL-GBIECAUS_5226333385-zrfE0CU6K_HWeoloJw%2APrQS46932911785%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap1t1%3Aneg;sid=233f10bae74766e2fc6a512a35f9cb76;all_sr_blocks=42267604_115184523_0_2_0;checkin=2019-03-03;checkout=2019-03-10;dest_id=-386792;dest_type=city;dist=0;group_adults=2;hapos=10;highlighted_blocks=42267604_115184523_0_2_0;hpos=10;nflt=hotelfacility%3D107%3Bfc%3D2%3Bpri%3D1%3B;room1=A%2CA;sb_price_type=total;sr_order=popularity;srepoch=1547811029;srpvid=c6af50eac2730234;type=total;ucfs=1&#hotelTmpl). Doble rooms about €46/night approx.
+
+* [Hotel Riazor](https://www.booking.com/hotel/es/riazor.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=2;nflt=pri%3D3%3Boos%3D1%3Bfc%3D2%3Bhotelfacility%3D107%3B;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&). Doble rooms about €70/night approx.
+
+* [Hotel Blue Coruña](https://www.booking.com/hotel/es/blue-coruaa.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=2;nflt=pri%3D3%3Boos%3D1%3Bfc%3D2%3Bhotelfacility%3D107%3B;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&). Doble rooms about €80/night approx.
+
+* [Hotel Nido](https://www.booking.com/hotel/es/nido.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=4;group_children=0;nflt=pri%3D1%3B;no_rooms=1;room1=A%2CA%2CA%2CA;sb_price_type=total;type=total;ucfs=1&). Triple rooms about €60/night approx.
+
+* [Hostal La Provinciana](https://www.booking.com/hotel/es/hostal-la-provinciana.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=4;group_children=0;nflt=pri%3D2%3B;no_rooms=1;room1=A%2CA%2CA%2CA;sb_price_type=total;type=total;ucfs=1&). Triple rooms about €70/night approx.
+
+* [Hotel Riazor](https://www.booking.com/hotel/es/riazor.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=4;group_children=0;nflt=pri%3D2%3B;no_rooms=1;room1=A%2CA%2CA%2CA;sb_price_type=total;type=total;ucfs=1&). Triple rooms about €100/night approx.
+
+* [Hotel Avenida](https://www.booking.com/hotel/es/avenida-la-coruna.es.html?aid=376363;label=booking-name-L%2AXf2U1sq4%2AGEkIwcLOALQS267777916054%3Apl%3Ata%3Ap1%3Ap22%2C208%2C000%3Aac%3Aap1t1%3Aneg%3Afi%3Atiaud-294889296613%3Akwd-65526620%3Alp9061032%3Ali%3Adec%3Adm;sid=199452e91a27b6ff7f3634023ffe006c;all_sr_blocks=9359316_129846591_0_2_0;checkin=2019-03-03;checkout=2019-03-10;dest_id=-386792;dest_type=city;dist=0;group_adults=4;group_children=0;hapos=3;highlighted_blocks=9359316_129846591_0_2_0;hpos=3;map=1;nflt=hotelfacility%3D107%3Bfc%3D2%3Bpri%3D1%3Boos%3D1%3B;no_rooms=1;req_adults=4;req_children=0;room1=A%2CA%2CA%2CA;sb_price_type=total;sr_order=popularity;srepoch=1547663986;srpvid=e5688338af0f02ae;type=total;ucfs=1&#map_closed). Quadruple rooms about €70/night approx.
 
 ## Transportation. How to arrive
 
