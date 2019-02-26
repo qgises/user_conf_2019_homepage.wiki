@@ -203,7 +203,7 @@ The "Entroido" is the Galician terms for Carnival. As soon as we have the progra
 
 ## Touristic walk (Managed by Municipality)
 
-A walk to discover the history of the city. **Not yet scheduled** but would be Thusday (5th) or Wednesday (6th) night.
+A walk to discover the history of the city. Tuesday 5th at 20:15 starting from Maria Pita square in front of the municipality. The guide offered by the administration will take 1.5h.
 
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
