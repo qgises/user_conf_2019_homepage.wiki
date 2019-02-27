@@ -109,7 +109,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 * UserConference web page: [2019.qgis.es](http://2019.qgis.es)
-* Wroskshops and demos [timetable](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=1528479278)
+* Wokshops and demos [timetable](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=1528479278)
 * [Track 1](https://docs.google.com/spreadsheets/d/1yA7DyTJSOexk-KWU0KLGAAJh713z21dJ1iHGC1GBRlo/edit#gid=987302041)
 * [Track 2](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=2133168314)
 
