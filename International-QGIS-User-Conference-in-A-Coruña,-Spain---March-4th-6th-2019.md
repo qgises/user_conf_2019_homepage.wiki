@@ -108,6 +108,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Program
 
+Remember is Carnival. Dress yourself as a real galician e.g. something remembering QGIS colors green and yellow.
+
 * UserConference web page: [2019.qgis.es](http://2019.qgis.es)
 * Wokshops and demos [timetable](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=1528479278)
 * [Track 1](https://docs.google.com/spreadsheets/d/1yA7DyTJSOexk-KWU0KLGAAJh713z21dJ1iHGC1GBRlo/edit#gid=987302041)
