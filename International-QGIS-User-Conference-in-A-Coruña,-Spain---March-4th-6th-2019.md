@@ -144,7 +144,11 @@ We can recommend these accommodations for their quality / price ratio and if you
 ## Transportation. How to arrive
 
 !!! IMPORTANT NOTE !!! Tuesday 5th is holiday in Spain (Carnival) you should take care that will be less buses from the Airport to the city center.
-Who is attending workshops this day can use the UDC bus from city center that granted to have regular frequency (5/7 minutes) for the start and end of workshops. Outside this time window it will have a 40m frequency due to holiday
+Who is attending workshops this day can use the UDC bus from city center that will have the normal holiday frequency (40') BUT at the start and the end of workshops.
+
+Municipality reinforced the frequency at workshop start/stop with this timetable:
+From "Plaza de Pontevedra" to university (Campus Elviña): 07:40 – 08:20 – 09:00 – 09:40
+From University (Campus Elviña) to "Plaza de Pontevedra": 19:10 – 19:50
 
 ### By air
 
