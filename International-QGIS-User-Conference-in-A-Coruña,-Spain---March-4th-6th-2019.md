@@ -147,7 +147,9 @@ We can recommend these accommodations for their quality / price ratio and if you
 Who is attending workshops this day can use the UDC bus from city center that will have the normal holiday frequency (40') BUT at the start and the end of workshops.
 
 Municipality reinforced the frequency at workshop start/stop with this timetable:
+
 From "Plaza de Pontevedra" to university (Campus Elviña): 07:40 – 08:20 – 09:00 – 09:40
+
 From University (Campus Elviña) to "Plaza de Pontevedra": 19:10 – 19:50
 
 ### By air
