@@ -104,6 +104,9 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [NexusGeographics](https://www.nexusgeographics.com/)
 * [BGEO](http://www.bgeo.es/)
 * [iCarto](http://icarto.es/)
+* [BGEO OPEN GIS](http://www.bgeo.es/)
+* [PROYESTEGAL](http://www.proyestegal.com/)
+* [INGENIERIA INSITU](https://ingenieriainsitu.com/)
 * Sponsors needed!
 
 
