@@ -64,7 +64,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 (Volunteers)
 * Pablo Sanxiao psanxiao@gmail.com
 * Brais Arias braisarias@gmail.com
-* Xan Vieiro 
+* Xan Vieiro gallaecia6@gmail.com
 * Micho García michogar@gmail.com
 * David Pereira dvdpermar@gmail.com
 * Adrian adrianet82@gmail.com
