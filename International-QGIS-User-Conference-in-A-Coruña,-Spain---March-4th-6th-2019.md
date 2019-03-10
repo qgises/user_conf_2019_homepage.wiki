@@ -61,7 +61,13 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * Francisco Raga López franka1986@gmail.com
 * David Fernández Arango davidfernandezarango@hotmail.com
 
-(more to be added)
+(Volunteers)
+* Pablo Sanxiao psanxiao@gmail.com
+* Brais Arias braisarias@gmail.com
+* Xan Vieiro 
+* Micho García michogar@gmail.com
+* David Pereira dvdpermar@gmail.com
+* Adrian adrianet82@gmail.com
 
 
 ## Contact
@@ -107,7 +113,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [BGEO OPEN GIS](http://www.bgeo.es/)
 * [PROYESTEGAL](http://www.proyestegal.com/)
 * [INGENIERIA INSITU](https://ingenieriainsitu.com/)
-* Sponsors needed!
+* [GPUL](https://gpul.org/)
 
 
 ## Program
