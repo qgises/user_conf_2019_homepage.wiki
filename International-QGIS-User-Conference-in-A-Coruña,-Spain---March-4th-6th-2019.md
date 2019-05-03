@@ -1,5 +1,6 @@
 - [International QGIS User Conference](#international-qgis-user-conference)
   * [Financial report](#financial-report)
+  * [Video recordings](#video-recordings)
   * [QGIS Developer Meeting](#qgis-developer-meeting)
   * [Code of conduct](#code-of-conduct)
   * [Period and location](#period-and-location)
@@ -42,6 +43,10 @@ Remember is Carnival. Dress yourself as a real galician e.g. something rememberi
 ## Financial report
 
 Final [financial report](https://docs.google.com/document/d/1XMZsyP5mEE4ZKdCbd4YXx1wptkmGitZFjZ6cfvw8Hmo/edit) of the Conference and Hackmeeting
+
+## Video recordings
+
+Conference videos can be found at [av.tib.eu](https://av.tib.eu/series/630/qgis+acoruna+konferenz+2019) portal:
 
 ## QGIS Developer Meeting
 
