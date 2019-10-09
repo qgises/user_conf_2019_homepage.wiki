@@ -6,7 +6,7 @@ For being used in next events, you can see below the list of available items and
 
 ## 22nd QGIS Hackfests in Bucharest, Romania
  - USB microphone -> Tudor Bărăscu, Email: tudor.barascu@qtibia.ro
- - QGIS banner -> Raymond, Email:
+ - QGIS banner -> Raymond, Email: r.nijssen@terglobo.nl
  - QGIS banner -> Carmen Díez Sanmartín, Email: carmen10maica@gmail.com
 
 ## 21nd QGIS Hackfests in A Coruña, Spain
